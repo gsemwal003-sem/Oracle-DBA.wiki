@@ -1,0 +1,160 @@
+
+1. What is a Data Center?
+
+A data center is like a big, secure building where powerful computers (servers) are kept. These servers store and manage data for cloud services.
+
+
+2. Types of Data Centers:
+
+➤ Fault Domain (FD):
+
+A set of hardware (servers, racks, power) that share a single point of failure. If one FD fails, others are unaffected.
+
+➤ Availability Domain (AD):
+
+A physical data center in a region with its own power and network, isolated from failures in other ADs.
+
+➤ Regional Availability Domain (RAD):
+
+A group of Availability Domains that together offer higher availability and fault tolerance across a region.
+
+
+
+---
+
+Linux Command Lines
+
+1. Clear the screen
+Command:
+
+clear
+
+Shortcut: Ctrl + L
+
+
+2. To know which server we are connected to
+Command:
+
+uname
+
+
+3. To know the current user name
+Command:
+
+whoami
+
+
+4. To see today’s date
+Command:
+
+date
+
+
+5. To view a calendar
+Commands:
+
+cal 8 2025
+cal Aug 2025
+
+
+6. To see how long the system/server has been running
+Command:
+
+uptime
+
+
+7. To know the home location or current working directory
+Command:
+
+pwd   # Present Working Directory
+
+> Root mount point or Root Directory (/) is the top-level directory in the Linux file system hierarchy.
+
+
+
+
+8. To go one step back or to a parent directory
+Command:
+
+cd ..
+
+
+9. To move to a specific directory
+Example:
+
+cd /home/ec2-user/
+
+
+10. To go directly to the root directory
+Command:
+
+cd /
+
+
+11. To go directly to the home directory
+Command:
+
+cd ~
+
+
+12. To see all files and directories
+Command:
+
+ls
+
+
+
+
+---
+
+Extra Tips and Useful Commands
+
+13. To check if it’s a file or directory
+
+
+
+If it starts with d, it’s a directory
+
+If it starts with -, it’s a file
+Example command:
+
+ls -l
+
+
+14. To create a directory
+Command:
+
+
+
+mkdir
+
+15. To list files in descending order (by time)
+Command:
+
+
+
+ls -lt
+
+(Use ls -lrt for reverse time listing)
+
+16. To create a file
+Command:
+
+
+
+touch filename
+
+17. To create a subdirectory inside an existing directory
+Example:
+
+
+
+mkdir wool/sho
+
+18. To create a directory along with subdirectories
+Command:
+
+
+
+mkdir -p wool/sho
+
