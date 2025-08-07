@@ -97,5 +97,69 @@ Two users trying to book the last available ticket at the same time — isolatio
 If a successful order is placed and the server crashes, the order info is still in the database after recovery.
 
 
+Types of SQL (Structured Query Language)
+SQL is categorized into five main types based on the operations they perform:
 
+1️⃣ DDL – Data Definition Language
+Used to define and modify the structure of database objects like tables, schemas, etc.
+
+Common DDL Commands:
+
+CREATE – Create a new table or database
+
+ALTER – Modify an existing database object (e.g., add a column)
+
+DROP – Delete a table or database
+
+TRUNCATE – Remove all records from a table (faster than DELETE)
+
+2️⃣ DML – Data Manipulation Language
+Used to manipulate the data inside tables.
+
+Common DML Commands:
+
+SELECT – Retrieve data from a database
+
+INSERT – Add new records
+
+UPDATE – Modify existing records
+
+DELETE – Remove records
+
+3️⃣ DCL – Data Control Language
+Used to control access and permissions on the database.
+
+Common DCL Commands:
+
+GRANT – Give user access privileges
+
+REVOKE – Remove access privileges
+
+4️⃣ TCL – Transaction Control Language
+Used to manage transactions in a database.
+
+Common TCL Commands:
+
+COMMIT – Save all changes made in the transaction
+
+ROLLBACK – Undo changes if something goes wrong
+
+SAVEPOINT – Set a point to partially roll back to
+
+SET TRANSACTION – Define transaction characteristics
+
+5️⃣ DQL – Data Query Language
+Used for querying data. Some classifications treat DQL as part of DML, but it’s often listed separately.
+
+DQL Command:
+
+SELECT – (Also listed under DML) Retrieves data from tables
+
+Summary Table:
+Type	Full Form	Purpose	Example
+DDL	Data Definition Language	Structure of DB objects	CREATE
+DML	Data Manipulation Language	Manipulate table data	INSERT
+DCL	Data Control Language	Manage access/permissions	GRANT
+TCL	Transaction Control Language	Manage transactions	COMMIT
+DQL	Data Query Language	Fetch data from DB	SELECT
 
