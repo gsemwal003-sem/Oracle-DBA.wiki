@@ -13,4 +13,4 @@
 12. Count how many employees have commission percentages recorded--->>SELECT count(commission_pct)from employees;.
 13. Find the number of distinct job IDs in the Employees table--=-=select distinct(job_id)from employees;
 14. Display the total number of departments in the Departments table--select count(department_id) from employees;
-15. Find the sum of all salaries for department 50-select sum(salary) AS total_salary from employees;
+15. Find the sum of all salaries for department 50-select sum(salary)from employees where department_id = 50;
